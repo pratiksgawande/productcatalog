@@ -25,3 +25,10 @@ productcatalog/
 ├── index.html    # Main HTML structure
 ├── style.css     # Styling and layout
 └── script.js     # JavaScript logic for rendering and interactions
+
+##Technologies Used
+HTML5: Markup structure
+
+CSS3: Layout and custom styling
+
+JavaScript (ES6+): Dynamic product rendering and interactivity
