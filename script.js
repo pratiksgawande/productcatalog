@@ -39,3 +39,6 @@ document.getElementById('category-filter').addEventListener('change', function()
         displayProducts(filteredProducts); // Display filtered products
     }
 });
+
+
+
